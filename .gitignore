@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+outputs/
+wandb/
+.pytest_cache/
+*.docx
+# large per-sample training logs; commit them deliberately if you want them public
+results/samples.jsonl

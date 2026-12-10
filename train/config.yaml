@@ -1,0 +1,31 @@
+# GRPO + LoRA on a free Colab T4. Override any key: --set key=value
+model: Qwen/Qwen2.5-0.5B-Instruct
+output_dir: outputs/grpo
+run_name: grpo-plain
+hardened_reward: false        # Phase 6 retrain: true (scanner + fresh tests)
+
+# LoRA
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_targets: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+# GRPO
+num_generations: 8            # samples per prompt (the "group")
+per_device_train_batch_size: 8
+gradient_accumulation_steps: 2  # 16 completions = 2 prompts x 8 per optimizer step
+max_completion_length: 384
+temperature: 0.8
+learning_rate: 1.0e-5
+beta: 0.04                    # KL brake toward the base model
+max_steps: 300
+format_reward_weight: 1.0     # format reward is already capped at 0.1
+
+# Runtime
+fp16: true                    # T4 has no bf16
+bf16: false
+gradient_checkpointing: true
+logging_steps: 10
+save_steps: 50                # more points for the pass@1-by-checkpoint curve than the plan's 100
+seed: 42
+report_to: none               # or wandb
