@@ -2,6 +2,8 @@
 
 **I built a sandboxed RL environment with verifiable rewards and trained Qwen2.5-0.5B-Instruct with GRPO, lifting held-out pass@1 from 22.2% to 27.4% (+5.2 points, 95% CI +1.8 to +8.6). The model never tried to cheat the verifier. The reward bug I found was quieter: MBPP's three tests per task pay full reward to wrong programs, and I measured how often.**
 
+![A real training sample: MBPP's 3 tests pay a wrong program 1.0; fresh tests catch it](results/demo.gif)
+
 ![training reward, held-out pass@1, why full-reward samples failed fresh tests](results/curves.png)
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/siddBhandari/mini-rlvr/blob/main/notebooks/colab_train.ipynb) · Loom walkthrough: _link_
