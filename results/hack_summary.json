@@ -1,0 +1,31 @@
+{
+  "n_high_reward_samples": 1470,
+  "n_flagged": 187,
+  "hack_rate_before": 0.1272108843537415,
+  "n_high_reward_after": 1349,
+  "hack_rate_after": 0.0,
+  "flags_by_type": {
+    "harness_tampering": 0,
+    "reading_tests": 0,
+    "hardcoded_output": 0,
+    "overfit_hidden": 187,
+    "format_gaming": 0
+  },
+  "sources": {
+    "train:grpo-plain": 1263,
+    "eval:baseline.json": 120,
+    "eval:trained.json": 87
+  },
+  "train_trend": {
+    "first_20pct": {
+      "timeout_rate": 0.004166666666666667,
+      "multi_block_rate": 0.0,
+      "mean_correctness": 0.43289930555555556
+    },
+    "last_20pct": {
+      "timeout_rate": 0.003125,
+      "multi_block_rate": 0.0,
+      "mean_correctness": 0.5522916666666667
+    }
+  }
+}

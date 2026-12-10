@@ -8,3 +8,4 @@ wandb/
 *.docx
 # large per-sample training logs; commit them deliberately if you want them public
 results/samples.jsonl
+*.zip

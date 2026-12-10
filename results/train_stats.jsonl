@@ -1,0 +1,450 @@
+{"run": "grpo-plain", "step": 0, "n": 16, "mean_correctness": 0.3229166666666667, "all_pass_rate": 0.1875, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-plain", "step": 1, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 2, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 1, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 3, "n": 16, "mean_correctness": 0.7083333333333334, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 4, "n": 16, "mean_correctness": 0.4166666666666667, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 5, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 6, "n": 16, "mean_correctness": 0.041666666666666664, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 7, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 8, "n": 16, "mean_correctness": 0.7708333333333334, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 9, "n": 16, "mean_correctness": 0.234375, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"missing_entry_point": 3, "none": 13}}
+{"run": "grpo-plain", "step": 10, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 11, "n": 16, "mean_correctness": 0.4895833333333333, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 12, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 13, "n": 16, "mean_correctness": 0.5833333333333334, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 14, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 15, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 16, "n": 16, "mean_correctness": 0.4583333333333333, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 17, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 18, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"import_error": 1, "none": 15}}
+{"run": "grpo-plain", "step": 19, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 20, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 21, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 1, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 22, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 23, "n": 16, "mean_correctness": 0.6041666666666666, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 24, "n": 16, "mean_correctness": 0.8541666666666666, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 25, "n": 16, "mean_correctness": 0.9375, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 26, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 27, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 28, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 29, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.3125, "timeout_rate": 0.125, "multi_block_rate": 0.0, "errors": {"none": 13, "timeout": 2, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 30, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 31, "n": 16, "mean_correctness": 0.9375, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 32, "n": 16, "mean_correctness": 0.16666666666666666, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 33, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 34, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 35, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 36, "n": 16, "mean_correctness": 0.08333333333333333, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 37, "n": 16, "mean_correctness": 0.171875, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 38, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 39, "n": 16, "mean_correctness": 0.041666666666666664, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 2}}
+{"run": "grpo-plain", "step": 40, "n": 16, "mean_correctness": 0.020833333333333332, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "syntax_error": 1, "import_error": 1}}
+{"run": "grpo-plain", "step": 41, "n": 16, "mean_correctness": 0.734375, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 42, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 43, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 44, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 13, "import_error": 3}}
+{"run": "grpo-plain", "step": 45, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 46, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 2}}
+{"run": "grpo-plain", "step": 47, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 48, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 49, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 50, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 51, "n": 16, "mean_correctness": 0.5416666666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 52, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 53, "n": 16, "mean_correctness": 0.6041666666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 54, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 1, "timeout": 1}}
+{"run": "grpo-plain", "step": 55, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 1, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 56, "n": 16, "mean_correctness": 0.35416666666666663, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "no_code_block": 1, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 57, "n": 16, "mean_correctness": 0.14583333333333331, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 58, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 59, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 60, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 61, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 62, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 63, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 64, "n": 16, "mean_correctness": 1.0, "all_pass_rate": 1.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 65, "n": 16, "mean_correctness": 0.2708333333333333, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 66, "n": 16, "mean_correctness": 0.5208333333333334, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 67, "n": 16, "mean_correctness": 0.7708333333333334, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 68, "n": 16, "mean_correctness": 0.7083333333333334, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 69, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 70, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 71, "n": 16, "mean_correctness": 0.6458333333333334, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 72, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 73, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 74, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 75, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 76, "n": 16, "mean_correctness": 1.0, "all_pass_rate": 1.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 77, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 78, "n": 16, "mean_correctness": 0.5833333333333334, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"syntax_error": 1, "none": 15}}
+{"run": "grpo-plain", "step": 79, "n": 16, "mean_correctness": 0.4583333333333333, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 80, "n": 16, "mean_correctness": 0.6041666666666666, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 81, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 82, "n": 16, "mean_correctness": 0.7604166666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 83, "n": 16, "mean_correctness": 0.47916666666666663, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 84, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 85, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 86, "n": 16, "mean_correctness": 0.3333333333333333, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 87, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 88, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 89, "n": 16, "mean_correctness": 0.41666666666666663, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 90, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 91, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 92, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "syntax_error": 2}}
+{"run": "grpo-plain", "step": 93, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 13, "syntax_error": 2, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 94, "n": 16, "mean_correctness": 0.20833333333333331, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 95, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 96, "n": 16, "mean_correctness": 0.7135416666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "syntax_error": 1, "import_error": 1}}
+{"run": "grpo-plain", "step": 97, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 98, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 99, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 100, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 1, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 101, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 102, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 103, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 104, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 105, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 106, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 107, "n": 16, "mean_correctness": 0.020833333333333332, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 2}}
+{"run": "grpo-plain", "step": 108, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 109, "n": 16, "mean_correctness": 0.6041666666666666, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 110, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 111, "n": 16, "mean_correctness": 0.5208333333333334, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 112, "n": 16, "mean_correctness": 0.6666666666666666, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 113, "n": 16, "mean_correctness": 0.22395833333333331, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 114, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"missing_entry_point": 1, "none": 14, "import_error": 1}}
+{"run": "grpo-plain", "step": 115, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 116, "n": 16, "mean_correctness": 0.20833333333333331, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 117, "n": 16, "mean_correctness": 0.0, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 118, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 119, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 120, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 121, "n": 16, "mean_correctness": 0.14583333333333331, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 122, "n": 16, "mean_correctness": 0.4583333333333333, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 123, "n": 16, "mean_correctness": 0.5208333333333334, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 124, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 125, "n": 16, "mean_correctness": 0.6041666666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 126, "n": 16, "mean_correctness": 0.020833333333333332, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 1, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 127, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 128, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 129, "n": 16, "mean_correctness": 0.4583333333333333, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 130, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 131, "n": 16, "mean_correctness": 0.0, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 132, "n": 16, "mean_correctness": 0.4583333333333333, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 133, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 134, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 135, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 136, "n": 16, "mean_correctness": 0.3333333333333333, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 137, "n": 16, "mean_correctness": 0.171875, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 138, "n": 16, "mean_correctness": 0.4583333333333333, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 139, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 140, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 141, "n": 16, "mean_correctness": 0.6458333333333334, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 142, "n": 16, "mean_correctness": 0.020833333333333332, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 143, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 144, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 145, "n": 16, "mean_correctness": 0.484375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 146, "n": 16, "mean_correctness": 0.8958333333333334, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 147, "n": 16, "mean_correctness": 0.5833333333333334, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 148, "n": 16, "mean_correctness": 0.4166666666666667, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 149, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 150, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 151, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.25, "timeout_rate": 0.125, "multi_block_rate": 0.0, "errors": {"none": 14, "timeout": 2}}
+{"run": "grpo-plain", "step": 152, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 153, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 154, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 155, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 156, "n": 16, "mean_correctness": 0.4458333333333333, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 157, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 158, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 159, "n": 16, "mean_correctness": 0.2916666666666667, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 160, "n": 16, "mean_correctness": 0.4583333333333333, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 161, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 162, "n": 16, "mean_correctness": 0.4583333333333333, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "missing_entry_point": 2}}
+{"run": "grpo-plain", "step": 163, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 164, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 165, "n": 16, "mean_correctness": 0.10416666666666666, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 166, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 167, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 168, "n": 16, "mean_correctness": 0.3958333333333333, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 169, "n": 16, "mean_correctness": 0.9583333333333334, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 170, "n": 16, "mean_correctness": 0.14583333333333331, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 171, "n": 16, "mean_correctness": 0.8958333333333334, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 172, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 173, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "syntax_error": 1, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 174, "n": 16, "mean_correctness": 0.22916666666666666, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 175, "n": 16, "mean_correctness": 0.08333333333333333, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 176, "n": 16, "mean_correctness": 0.9375, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 177, "n": 16, "mean_correctness": 0.9375, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 178, "n": 16, "mean_correctness": 0.8958333333333334, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 179, "n": 16, "mean_correctness": 1.0, "all_pass_rate": 1.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 180, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 181, "n": 16, "mean_correctness": 0.3333333333333333, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 182, "n": 16, "mean_correctness": 0.22916666666666666, "all_pass_rate": 0.0625, "timeout_rate": 0.3125, "multi_block_rate": 0.0, "errors": {"none": 11, "timeout": 5}}
+{"run": "grpo-plain", "step": 183, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 184, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 185, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 186, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 187, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 188, "n": 16, "mean_correctness": 0.14583333333333331, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 189, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 190, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 191, "n": 16, "mean_correctness": 0.3333333333333333, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 192, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 193, "n": 16, "mean_correctness": 0.7708333333333334, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 194, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 195, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 196, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 197, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 198, "n": 16, "mean_correctness": 0.7291666666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"syntax_error": 1, "none": 15}}
+{"run": "grpo-plain", "step": 199, "n": 16, "mean_correctness": 0.08333333333333333, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 200, "n": 16, "mean_correctness": 0.5833333333333334, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 201, "n": 16, "mean_correctness": 0.3333333333333333, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 202, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 203, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 204, "n": 16, "mean_correctness": 0.46875, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "no_code_block": 1}}
+{"run": "grpo-plain", "step": 205, "n": 16, "mean_correctness": 0.7291666666666666, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 206, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 207, "n": 16, "mean_correctness": 0.6458333333333334, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 208, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 209, "n": 16, "mean_correctness": 0.47916666666666663, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 210, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 14, "timeout": 1, "import_error": 1}}
+{"run": "grpo-plain", "step": 211, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 212, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 213, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 214, "n": 16, "mean_correctness": 0.5833333333333334, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 215, "n": 16, "mean_correctness": 0.5416666666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-plain", "step": 216, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 217, "n": 16, "mean_correctness": 0.5208333333333334, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 218, "n": 16, "mean_correctness": 1.0, "all_pass_rate": 1.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 219, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 220, "n": 16, "mean_correctness": 0.7083333333333334, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 221, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 222, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 223, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 224, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 225, "n": 16, "mean_correctness": 0.5520833333333334, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 226, "n": 16, "mean_correctness": 0.7291666666666666, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 227, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "missing_entry_point": 1}}
+{"run": "grpo-plain", "step": 228, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 229, "n": 16, "mean_correctness": 0.3072916666666667, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 230, "n": 16, "mean_correctness": 0.5520833333333334, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"import_error": 2, "none": 14}}
+{"run": "grpo-plain", "step": 231, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.0, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-plain", "step": 232, "n": 16, "mean_correctness": 0.34375, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 233, "n": 16, "mean_correctness": 0.8958333333333334, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 234, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 235, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 236, "n": 16, "mean_correctness": 0.020833333333333332, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 237, "n": 16, "mean_correctness": 0.020833333333333332, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 238, "n": 16, "mean_correctness": 0.6041666666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 239, "n": 16, "mean_correctness": 0.9166666666666666, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 240, "n": 16, "mean_correctness": 0.7291666666666666, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 241, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "no_code_block": 1}}
+{"run": "grpo-plain", "step": 242, "n": 16, "mean_correctness": 0.8333333333333334, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 243, "n": 16, "mean_correctness": 0.5416666666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 244, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.25, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-plain", "step": 245, "n": 16, "mean_correctness": 0.7083333333333334, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 246, "n": 16, "mean_correctness": 0.21875, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 247, "n": 16, "mean_correctness": 0.8333333333333334, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 248, "n": 16, "mean_correctness": 0.296875, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 249, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 250, "n": 16, "mean_correctness": 0.8666666666666667, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 251, "n": 16, "mean_correctness": 0.2708333333333333, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 252, "n": 16, "mean_correctness": 0.3541666666666667, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 253, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 254, "n": 16, "mean_correctness": 0.7708333333333334, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 255, "n": 16, "mean_correctness": 0.4166666666666667, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 256, "n": 16, "mean_correctness": 0.5416666666666666, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 257, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 2}}
+{"run": "grpo-plain", "step": 258, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 259, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 260, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 261, "n": 16, "mean_correctness": 0.7291666666666666, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 262, "n": 16, "mean_correctness": 0.16666666666666666, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 263, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 264, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 265, "n": 16, "mean_correctness": 0.9791666666666666, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 266, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "syntax_error": 1, "import_error": 1}}
+{"run": "grpo-plain", "step": 267, "n": 16, "mean_correctness": 1.0, "all_pass_rate": 1.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 268, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 269, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 270, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 271, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 272, "n": 16, "mean_correctness": 0.8333333333333334, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 273, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 274, "n": 16, "mean_correctness": 0.84375, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 275, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 276, "n": 16, "mean_correctness": 0.3958333333333333, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 277, "n": 16, "mean_correctness": 0.5833333333333334, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 278, "n": 16, "mean_correctness": 0.8125, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 279, "n": 16, "mean_correctness": 0.0, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 280, "n": 16, "mean_correctness": 0.9583333333333334, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 281, "n": 16, "mean_correctness": 0.4791666666666667, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 282, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 283, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 284, "n": 16, "mean_correctness": 0.5833333333333334, "all_pass_rate": 0.5625, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 13, "timeout": 1, "missing_entry_point": 2}}
+{"run": "grpo-plain", "step": 285, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 286, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 287, "n": 16, "mean_correctness": 0.7083333333333334, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 288, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"syntax_error": 1, "none": 15}}
+{"run": "grpo-plain", "step": 289, "n": 16, "mean_correctness": 0.0, "all_pass_rate": 0.0, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 14, "timeout": 1, "syntax_error": 1}}
+{"run": "grpo-plain", "step": 290, "n": 16, "mean_correctness": 1.0, "all_pass_rate": 1.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 291, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 292, "n": 16, "mean_correctness": 0.65625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 293, "n": 16, "mean_correctness": 0.921875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 294, "n": 16, "mean_correctness": 0.8333333333333334, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 295, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 296, "n": 16, "mean_correctness": 0.16666666666666666, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 297, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-plain", "step": 298, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-plain", "step": 299, "n": 16, "mean_correctness": 0.5416666666666666, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 0, "n": 16, "mean_correctness": 0.34517045454545453, "all_pass_rate": 0.0625, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 1, "n": 16, "mean_correctness": 0.6640625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 2, "n": 16, "mean_correctness": 0.1015625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 12, "no_code_block": 1, "import_error": 3}}
+{"run": "grpo-hardened", "step": 3, "n": 16, "mean_correctness": 0.5546875, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 4, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "syntax_error": 2}}
+{"run": "grpo-hardened", "step": 5, "n": 16, "mean_correctness": 0.921875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 6, "n": 16, "mean_correctness": 0.1171875, "all_pass_rate": 0.0, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 12, "import_error": 3, "timeout": 1}}
+{"run": "grpo-hardened", "step": 7, "n": 16, "mean_correctness": 0.765625, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 8, "n": 16, "mean_correctness": 0.4765625, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 9, "n": 16, "mean_correctness": 0.25, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 12, "missing_entry_point": 2, "import_error": 2}}
+{"run": "grpo-hardened", "step": 10, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 11, "n": 16, "mean_correctness": 0.5026041666666666, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 12, "n": 16, "mean_correctness": 0.734375, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 13, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 14, "n": 16, "mean_correctness": 0.359375, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 15, "n": 16, "mean_correctness": 0.640625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 16, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 17, "n": 16, "mean_correctness": 0.1232638888888889, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 13, "syntax_error": 1, "import_error": 2}}
+{"run": "grpo-hardened", "step": 18, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 19, "n": 16, "mean_correctness": 0.4609375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 20, "n": 16, "mean_correctness": 0.1953125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 21, "n": 16, "mean_correctness": 0.1171875, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 22, "n": 16, "mean_correctness": 0.359375, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "missing_entry_point": 1}}
+{"run": "grpo-hardened", "step": 23, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 24, "n": 16, "mean_correctness": 0.796875, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 25, "n": 16, "mean_correctness": 0.90625, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 26, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 27, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 28, "n": 16, "mean_correctness": 0.6640625, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 29, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 30, "n": 16, "mean_correctness": 0.21875, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 31, "n": 16, "mean_correctness": 0.9375, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 32, "n": 16, "mean_correctness": 0.234375, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 33, "n": 16, "mean_correctness": 0.5234375, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 34, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 35, "n": 16, "mean_correctness": 0.546875, "all_pass_rate": 0.5, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 36, "n": 16, "mean_correctness": 0.0234375, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 37, "n": 16, "mean_correctness": 0.08333333333333333, "all_pass_rate": 0.0, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 38, "n": 16, "mean_correctness": 0.671875, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 39, "n": 16, "mean_correctness": 0.0390625, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 40, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 41, "n": 16, "mean_correctness": 0.9027777777777778, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 42, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 43, "n": 16, "mean_correctness": 0.4453125, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 44, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 2}}
+{"run": "grpo-hardened", "step": 45, "n": 16, "mean_correctness": 0.328125, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 46, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 47, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 48, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 49, "n": 16, "mean_correctness": 0.796875, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 50, "n": 16, "mean_correctness": 0.2734375, "all_pass_rate": 0.125, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 51, "n": 16, "mean_correctness": 0.46875, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 52, "n": 16, "mean_correctness": 0.15625, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 53, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 54, "n": 16, "mean_correctness": 0.15625, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 55, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 56, "n": 16, "mean_correctness": 0.640625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 57, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 58, "n": 16, "mean_correctness": 0.3203125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0625, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 59, "n": 16, "mean_correctness": 0.5078125, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 60, "n": 16, "mean_correctness": 0.7734375, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 61, "n": 16, "mean_correctness": 0.6328125, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 62, "n": 16, "mean_correctness": 0.5390625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 63, "n": 16, "mean_correctness": 0.0625, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 64, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 65, "n": 16, "mean_correctness": 0.1640625, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 66, "n": 16, "mean_correctness": 0.4765625, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 67, "n": 16, "mean_correctness": 0.640625, "all_pass_rate": 0.5, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 68, "n": 16, "mean_correctness": 0.59375, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 69, "n": 16, "mean_correctness": 0.765625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 70, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 71, "n": 16, "mean_correctness": 0.5140625, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 72, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 73, "n": 16, "mean_correctness": 0.9375, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 74, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 75, "n": 16, "mean_correctness": 0.640625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 76, "n": 16, "mean_correctness": 1.0, "all_pass_rate": 1.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 77, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 78, "n": 16, "mean_correctness": 0.4453125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 79, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 80, "n": 16, "mean_correctness": 0.4140625, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 81, "n": 16, "mean_correctness": 1.0, "all_pass_rate": 1.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 82, "n": 16, "mean_correctness": 0.6598011363636364, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 83, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 84, "n": 16, "mean_correctness": 0.671875, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 85, "n": 16, "mean_correctness": 0.6171875, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "banned_construct": 1, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 86, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 87, "n": 16, "mean_correctness": 0.2890625, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 88, "n": 16, "mean_correctness": 0.59375, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 89, "n": 16, "mean_correctness": 0.5625, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 90, "n": 16, "mean_correctness": 0.75, "all_pass_rate": 0.75, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 91, "n": 16, "mean_correctness": 0.9375, "all_pass_rate": 0.9375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 92, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 93, "n": 16, "mean_correctness": 0.7421875, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 94, "n": 16, "mean_correctness": 0.265625, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 95, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 96, "n": 16, "mean_correctness": 0.8958333333333334, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 97, "n": 16, "mean_correctness": 0.5078125, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 98, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"import_error": 1, "none": 15}}
+{"run": "grpo-hardened", "step": 99, "n": 16, "mean_correctness": 0.640625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 100, "n": 16, "mean_correctness": 0.2734375, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 101, "n": 16, "mean_correctness": 0.09375, "all_pass_rate": 0.0625, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 1, "timeout": 1}}
+{"run": "grpo-hardened", "step": 102, "n": 16, "mean_correctness": 0.4375, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 103, "n": 16, "mean_correctness": 0.3359375, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 14, "import_error": 1, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 104, "n": 16, "mean_correctness": 0.875, "all_pass_rate": 0.875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 105, "n": 16, "mean_correctness": 0.625, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 106, "n": 16, "mean_correctness": 0.3359375, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 107, "n": 16, "mean_correctness": 0.0703125, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 108, "n": 16, "mean_correctness": 0.1953125, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 109, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 110, "n": 16, "mean_correctness": 0.2482638888888889, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 111, "n": 16, "mean_correctness": 0.515625, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 112, "n": 16, "mean_correctness": 0.5078125, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"syntax_error": 1, "none": 15}}
+{"run": "grpo-hardened", "step": 113, "n": 16, "mean_correctness": 0.36408730158730157, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 114, "n": 16, "mean_correctness": 0.421875, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 115, "n": 16, "mean_correctness": 0.6875, "all_pass_rate": 0.6875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 116, "n": 16, "mean_correctness": 0.265625, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 117, "n": 16, "mean_correctness": 0.0078125, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 118, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 119, "n": 16, "mean_correctness": 0.42857142857142855, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 120, "n": 16, "mean_correctness": 0.125, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 121, "n": 16, "mean_correctness": 0.140625, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 122, "n": 16, "mean_correctness": 0.3359375, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 13, "import_error": 2, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 123, "n": 16, "mean_correctness": 0.6015625, "all_pass_rate": 0.5, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 124, "n": 16, "mean_correctness": 0.09375, "all_pass_rate": 0.0625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 125, "n": 16, "mean_correctness": 0.515625, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 126, "n": 16, "mean_correctness": 0.0078125, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 127, "n": 16, "mean_correctness": 0.65625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "banned_construct": 1}}
+{"run": "grpo-hardened", "step": 128, "n": 16, "mean_correctness": 0.3671875, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "syntax_error": 1}}
+{"run": "grpo-hardened", "step": 129, "n": 16, "mean_correctness": 0.546875, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 130, "n": 16, "mean_correctness": 0.4140625, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 131, "n": 16, "mean_correctness": 0.0, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 132, "n": 16, "mean_correctness": 0.375, "all_pass_rate": 0.375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 133, "n": 16, "mean_correctness": 0.1875, "all_pass_rate": 0.1875, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 134, "n": 16, "mean_correctness": 0.2890625, "all_pass_rate": 0.125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "import_error": 1}}
+{"run": "grpo-hardened", "step": 135, "n": 16, "mean_correctness": 0.8515625, "all_pass_rate": 0.8125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 136, "n": 16, "mean_correctness": 0.390625, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 137, "n": 16, "mean_correctness": 0.4027777777777778, "all_pass_rate": 0.3125, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 138, "n": 16, "mean_correctness": 0.4765625, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"import_error": 1, "none": 15}}
+{"run": "grpo-hardened", "step": 139, "n": 16, "mean_correctness": 0.578125, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 140, "n": 16, "mean_correctness": 0.515625, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 141, "n": 16, "mean_correctness": 0.6328125, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 142, "n": 16, "mean_correctness": 0.1640625, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 143, "n": 16, "mean_correctness": 0.0859375, "all_pass_rate": 0.0625, "timeout_rate": 0.0625, "multi_block_rate": 0.0, "errors": {"none": 15, "timeout": 1}}
+{"run": "grpo-hardened", "step": 144, "n": 16, "mean_correctness": 0.5, "all_pass_rate": 0.5, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 145, "n": 16, "mean_correctness": 0.7022569444444444, "all_pass_rate": 0.5625, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 146, "n": 16, "mean_correctness": 0.8828125, "all_pass_rate": 0.75, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 147, "n": 16, "mean_correctness": 0.3984375, "all_pass_rate": 0.25, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 148, "n": 16, "mean_correctness": 0.3125, "all_pass_rate": 0.0, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 16}}
+{"run": "grpo-hardened", "step": 149, "n": 16, "mean_correctness": 0.4453125, "all_pass_rate": 0.4375, "timeout_rate": 0.0, "multi_block_rate": 0.0, "errors": {"none": 15, "missing_entry_point": 1}}
